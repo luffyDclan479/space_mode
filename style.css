@@ -286,4 +286,3 @@ body.space-mode-active .space-clock-container { opacity: 1; pointer-events: auto
     .battery-container { top: 15px; right: 15px; font-size: 1rem; padding: 6px 12px; }
 }
 ::-webkit-scrollbar { width: 10px; } ::-webkit-scrollbar-track { background: #0a0a1a; } ::-webkit-scrollbar-thumb { background: #4a4a8a; border-radius: 5px; } ::-webkit-scrollbar-thumb:hover { background: #6a6ad4; }
-
