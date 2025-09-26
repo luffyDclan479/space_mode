@@ -16,6 +16,25 @@
         const pdfFrame = document.getElementById('pdf-frame');
         const pdfViewerFrameContainer = document.querySelector('.pdf-viewer-frame-container');
         const pdfNavButtons = document.querySelectorAll('.pdf-nav-btn');
+        // --- ADD THIS ELEMENT TO YOUR CACHED ELEMENTS AT THE TOP ---
+const pdfOpenLink = document.getElementById('pdf-open-link');
+
+// --- THEN, UPDATE THE EXISTING EVENT LISTENER ---
+if (pdfNavButtons) {
+    pdfNavButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const pdfSrc = button.dataset.src;
+            if (pdfSrc) {
+                if (pdfFrame) pdfFrame.src = pdfSrc;
+                if (pdfOpenLink) pdfOpenLink.href = pdfSrc; // <-- ADD THIS LINE
+                pdfNavButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                currentPdfZoom = 1.0;
+                applyZoom();
+            }
+        });
+    });
+}
         const pdfCloseBtn = document.getElementById('pdf-close-btn');
         const pdfZoomInBtn = document.getElementById('pdf-zoom-in-btn');
         const pdfZoomOutBtn = document.getElementById('pdf-zoom-out-btn');
