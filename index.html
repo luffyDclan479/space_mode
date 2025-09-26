@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sutej Agarwal | A Mind in Motion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="progress-bar"></div>
+    <canvas id="constellation-canvas"></canvas>
+    <div id="transition-overlay"></div>
+    <div class="mobile-nav-overlay"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SA</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">Philosophy</a></li>
+                <li><a href="#pursuit">Pursuit</a></li>
+                <li><a href="#beyond">Beyond</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="active-indicator"></li>
+            </ul>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="page-content">
+        <header id="hero">
+            <div class="hero-content">
+                <h1 class="name-animation"><span class="glowing-name">Sutej Agarwal</span></h1>
+                <h2 class="tagline" data-value="A Mind in Motion">A Mind in Motion</h2>
+            </div>
+        </header>
+        <main>
+            <section id="about" class="content-section align-left">
+                <div class="card" data-aos="fade-right"><div class="card-content"><h2 class="section-title">Core Philosophy: A Rational Approach</h2><p class="section-text">I navigate the world through a lens of reason, evidence, and a deep-seated belief in human potential. For me, atheism isn't a void, but a foundation of intellectual honesty. It’s the commitment to seek answers not in ancient texts or divine providence, but in the tangible laws of science and the boundless depths of human ingenuity. This philosophy extends to a strong sense of personal responsibility and civic sense—the understanding that we are the sole architects of our progress.</p></div></div>
+            </section>
+            <section id="pursuit" class="content-section align-right">
+                <div class="card" data-aos="fade-left"><div class="card-content"><div class="title-container"><img src="https://picsum.photos/id/24/100" alt="Physics Icon" class="title-icon"><h2 class="section-title">The Pursuit of Knowledge</h2></div><p class="section-text">My academic journey is an exercise in discipline, a principle validated by my 94% aggregate in the Class 10 boards. My current, singular focus is preparing for the Joint Entrance Examination (JEE). This is more than an exam; it's a daily battle against complexity. My heart belongs to Physics, especially the elegant worlds of Quantum Mechanics and Relativity, inspired by the profound joy <span class="highlight">Richard Feynman</span> found in discovery.</p></div></div>
+            </section>
+            <section id="beyond" class="content-section align-left">
+                <div class="card" data-aos="fade-right"><div class="card-content"><div class="title-container"><img src="https://picsum.photos/id/225/100" alt="Chess Icon" class="title-icon"><h2 class="section-title">Beyond the Books</h2></div><p class="section-text">I believe a sharp mind requires a broader perspective. On the basketball court (district level) I learned teamwork and resilience. On the chessboard (state level), I found a passion for pure strategy, admiring the genius of <span class="highlight">Magnus Carlsen</span>. This drive to build and solve extends to innovation, where my team's project was recognized in the top 10,000 nationwide in the Youth Ideathon.</p></div></div>
+            </section>
+            <section id="skills" class="content-section align-right">
+                 <div class="card" data-aos="fade-left"><div class="card-content"><h2 class="section-title">Technical Skills</h2><p class="section-text">In parallel with my core studies, I've cultivated a toolkit of technical skills essential for scientific and logical problem-solving in the modern world.</p><div class="skills-container"><span class="skill-tag">Python</span><span class="skill-tag">C++</span><span class="skill-tag">Data Structures</span><span class="skill-tag">Algorithms</span><button id="space-mode-btn" class="skill-tag space-mode-button">🚀 Space Mode</button></div></div></div>
+            </section>
+            <section id="contact" class="content-section align-center">
+                 <div class="card" data-aos="fade-up"><div class="card-content" style="text-align: center;"><h2 class="section-title">Get in Touch</h2><p class="section-text">I'm always open to discussing new ideas, projects, or a challenging game of chess. Feel free to reach out.</p><div class="contact-links"><a href="mailto:sutejagarwal149@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></div></div></div>
+            </section>
+        </main>
+        <footer><p>&copy; 2025 by Sutej Agarwal. All rights reserved.</p></footer>
+    </div>
+    
+    <div id="space-mode-container" class="space-clock-container">
+        <div id="space-clock-date" class="space-clock-date"></div>
+        <div id="space-clock-year" class="space-clock-year"></div>
+        <div id="space-clock-time" class="space-clock-time"></div>
+        <div id="space-clock-greeting" class="space-clock-greeting"></div>
+
+        <div id="battery-container" class="battery-container">
+            <i class="fas fa-bolt battery-charging-icon"></i>
+            <span id="battery-level"></span>
+        </div>
+        <button id="pdf-viewer-toggle-btn" class="space-mode-icon-btn" style="left: 25px; right: auto;" aria-label="Toggle PDF Viewer">
+            <i class="fas fa-book-reader"></i>
+        </button>
+        <button id="local-player-toggle-btn" class="space-mode-icon-btn" style="left: 90px; right: auto;" aria-label="Toggle Local Music Player">
+            <i class="fas fa-compact-disc"></i>
+        </button>
+        <button id="todo-toggle-btn" class="space-mode-icon-btn" aria-label="Toggle To-Do List">
+            <i class="fas fa-tasks"></i>
+        </button>
+        
+        <div id="local-player-container" class="local-player-container">
+            <div class="player-header">
+                <h3>Local Player</h3>
+                <button id="player-close-btn" class="control-btn" aria-label="Close Player"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="player-body">
+                <div class="album-art-container">
+                    <img src="https://picsum.photos/id/1015/300" alt="Album Art" id="album-art" class="album-art">
+                </div>
+                <div class="track-info">
+                    <h4 id="song-title">Song Title</h4>
+                </div>
+                <div class="progress-container">
+                    <div class="time-display" id="current-time">0:00</div>
+                    <input type="range" value="0" id="progress-bar" class="progress-bar-slider">
+                    <div class="time-display" id="duration">0:00</div>
+                </div>
+                <div class="player-controls">
+                    <button id="shuffle-btn" class="control-btn medium-btn"><i class="fas fa-random"></i></button>
+                    <button id="prev-btn" class="control-btn medium-btn"><i class="fas fa-step-backward"></i></button>
+                    <button id="play-pause-btn" class="control-btn large-btn"><i class="fas fa-play"></i></button>
+                    <button id="next-btn" class="control-btn medium-btn"><i class="fas fa-step-forward"></i></button>
+                    <button id="repeat-btn" class="control-btn medium-btn"><i class="fas fa-redo"></i></button>
+                </div>
+            </div>
+            <div class="playlist-container">
+                <ul id="playlist" class="playlist"></ul>
+            </div>
+        </div>
+        <audio id="audio-source"></audio>
+
+       <div id="todo-container" class="todo-container">
+            <div class="todo-header">
+                <h3 class="todo-title">Today's Objectives</h3>
+                <button id="todo-close-btn" class="control-btn" aria-label="Close To-Do List"><i class="fas fa-times"></i></button>
+            </div>
+            <ul id="todo-list" class="todo-list"></ul>
+            <form id="todo-form" class="todo-form">
+                <input type="text" id="todo-input" placeholder="Add a new objective..." autocomplete="off">
+                <button type="submit" aria-label="Add Task">+</button>
+            </form>
+        </div>
+        
+        <div id="pdf-viewer-container" class="pdf-viewer-container">
+            <div class="pdf-viewer-header">
+                <div class="pdf-viewer-nav">
+                    <button class="pdf-nav-btn active" data-src="Timetable_With_Coaching.pdf">Coaching Day</button>
+                    <button class="pdf-nav-btn" data-src="Timetable__With_MorningClasses.pdf">Morning Classes</button>
+                    <button class="pdf-nav-btn" data-src="Timetable_without_coaching.pdf">Self-Study Day</button>
+                </div>
+                <div class="pdf-viewer-controls">
+                    <button id="pdf-zoom-in-btn" class="control-btn" aria-label="Zoom In"><i class="fas fa-search-plus"></i></button>
+                    <button id="pdf-zoom-out-btn" class="control-btn" aria-label="Zoom Out"><i class="fas fa-search-minus"></i></button>
+                    <button id="pdf-close-btn" class="control-btn" aria-label="Close Viewer"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+            <div class="pdf-viewer-frame-container">
+                <iframe id="pdf-frame" src="Timetable_With_Coaching.pdf" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
